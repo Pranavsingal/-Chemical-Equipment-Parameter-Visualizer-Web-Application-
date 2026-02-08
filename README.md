@@ -116,13 +116,3 @@ python main.py
 ## Sample CSV
 A sample file is available at:
 - `sample_data/sample_equipment_data.csv`
-
-## Requirement Checklist
-- Web (React + Chart.js): ✅
-- Desktop (PyQt5 + Matplotlib): ✅
-- Django REST API + Pandas analytics: ✅
-- Store last 5 uploads (SQLite): ✅
-- Basic Authentication: ✅
-- PDF report generation: ✅ (`/api/report/`)
-- Sample CSV for demo/testing: ✅
-- Demo video: ⛔ add your 2–3 min screen-recording and link it here.
